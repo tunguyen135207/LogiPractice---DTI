@@ -1,0 +1,11 @@
+{
+  "name": "logipractice-chat-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Máy chủ trung gian giữa khung chat Trợ lý LogiPractice và OpenAI (giữ API key ở phía server).",
+  "scripts": {
+    "start": "node --env-file=.env server.js"
+  },
+  "engines": { "node": ">=20.6" }
+}
