@@ -69,12 +69,47 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 @media(max-width:600px){#lpchat{right:12px;bottom:12px}.lpc-body{height:230px}}
 </style>
 <style id="lp-dark" media="not all">:root{--navy:#d6e6ff;--blue:#70aaff;--coral:#ff9a88;--bg:#101b2a;--muted:#a9bcd4;--line:#34475f;--white:#182638;}html,body{background:#1f2e37;}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #344b65;}.primary{background:#2564bc;}.secondary{background:#1c2b3b;}.modal{background:#1a1e23;}.modal p{color:#bdc7d1;}.profile-note{color:#c4ccd6;}.profile-form input,.profile-form select{border:1px solid #384c61;background:#1a1e23;}.profile-form-error{color:#e0b6b1;}#lpchat{background:#1a1e23;border:1px solid #3a4a5f;}.lpc-head{background:#17396b;}.lpc-body{background:#1a1e23;}.lpc-msg{background:#19293e;color:#b6c5d6;}.lpc-msg.user{background:#19283e;}.lpc-typing i{background:#3f4c5a;}.lpc-form{border-top:1px solid #404b59;background:#1a1e23;}.lpc-form input{border:1px solid #3d4a5c;background:#151b29;}.lpc-form input:focus{border-color:#344b65;}.lpc-form input::placeholder{color:#cdd4dc;}.lpc-send{background:#a94337;}.lpc-send:hover{background:#6d352c;}html{color-scheme:dark} .lp-reset-btn{background:#46232d!important;color:#ffc0c6!important;border-color:#f1747d!important} .lpc-head{background:#17396b;color:#fff}</style><style>
-.modal:has(#lpSettings){width:min(540px,100%)}.lp-settings-row{display:grid;gap:7px;padding:13px 0;border-bottom:1px solid var(--line)}.lp-settings-row label{font-weight:750;color:var(--navy);font-size:.9rem}.lp-settings-row small{color:var(--muted);font-size:.75rem;line-height:1.6}.lp-settings-row select{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 12px;color:var(--navy);background:var(--white)}.lp-settings-check{display:flex;gap:10px;align-items:center}.lp-settings-check input{accent-color:#2684f5;width:18px;height:18px;flex:none}.lp-reset-btn{color:#b52c37!important;border:1px solid #eab0b3!important;background:#fff1f2!important}.lp-settings-footer{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0}.lp-settings-footer button{font-size:.75rem}html[data-lp-theme=dark] .lp-reset-btn{background:#46232d!important;color:#ffc0c6!important;border-color:#f1747d!important}@media(max-width:600px){#lpchat.min{width:215px}.lpc-title strong{font-size:.7rem}.lpc-title small{display:none}#lpchat.min .lpc-head{padding:10px 12px}}.lp-settings-note{font-size:.75rem!important;margin:9px 0!important}html[data-lp-motion=reduce] *,html[data-lp-motion=reduce] *::before,html[data-lp-motion=reduce] *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
-</style></head>
+.modal:has(#lpSettings){width:min(540px,100%)}.lp-settings-row{display:grid;gap:7px;padding:13px 0;border-bottom:1px solid var(--line)}.lp-settings-row label{font-weight:750;color:var(--navy);font-size:.9rem}.lp-settings-row small{color:var(--muted);font-size:.75rem;line-height:1.6}.lp-settings-row select{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 12px;color:var(--navy);background:var(--white)}.lp-settings-check{display:flex;gap:10px;align-items:center}.lp-settings-check input{accent-color:#2684f5;width:18px;height:18px;flex:none}.lp-reset-btn{color:#b52c37!important;border:1px solid #eab0b3!important;background:#fff1f2!important}.lp-settings-footer{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0}.lp-settings-footer button{font-size:.75rem}html[data-lp-theme=dark] .lp-reset-btn{background:#46232d!important;color:#ffc0c6!important;border-color:#f1747d!important}@media(max-width:600px){.lpc-title strong{font-size:.7rem}.lpc-title small{display:none}}.lp-settings-note{font-size:.75rem!important;margin:9px 0!important}html[data-lp-motion=reduce] *,html[data-lp-motion=reduce] *::before,html[data-lp-motion=reduce] *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+</style><style id="lp-chat-compact">
+#lpchat .lpc-launch-icon{display:none}
+#lpchat.min{width:52px;height:52px;border-radius:50%;border:0;background:#17396b;box-shadow:0 5px 20px rgba(15,40,75,.25);overflow:visible}
+#lpchat.min .lpc-head{padding:0;gap:0;width:100%;height:100%;border-radius:50%;background:transparent}
+#lpchat.min .lpc-head>.lpc-ico,#lpchat.min .lpc-title,#lpchat.min .lpc-collapse-icon{display:none}
+#lpchat.min .lpc-min{width:100%;height:100%;border-radius:50%;background:#17396b;color:#fff;cursor:pointer;display:grid;place-items:center;padding:0}
+#lpchat.min .lpc-min:hover{background:#24518c}
+#lpchat.min .lpc-min:focus-visible{outline:3px solid #65aaff;outline-offset:3px}
+#lpchat.min .lpc-launch-icon{display:block;width:25px;height:25px}
+</style>
+<style id="lp-feedback-css">
+.modal:has(#lpFeedbackForm){width:min(580px,100%);max-height:90dvh}
+.lp-feedback-intro{font-size:.85rem;margin:0 0 16px!important;line-height:1.65}
+#lpFeedbackForm{display:grid;gap:14px;color:var(--navy)}
+.lp-feedback-field{display:grid;gap:6px;min-width:0}
+.lp-feedback-field label{font-size:.85rem;font-weight:700}
+.lp-feedback-field input,.lp-feedback-field select,.lp-feedback-field textarea{font:inherit;font-size:.9rem;min-width:0;width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--white);color:var(--navy)}
+.lp-feedback-field textarea{min-height:115px;resize:vertical;line-height:1.6}
+.lp-feedback-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.lp-feedback-privacy{font-size:.75rem!important;line-height:1.6;margin:0!important;color:var(--muted)!important}
+.lp-feedback-status:empty{display:none}
+.lp-feedback-status{font-size:.85rem;line-height:1.6;padding:10px 12px;border-radius:10px;background:#eef5ff;color:#16396b;overflow-wrap:anywhere}
+.lp-feedback-status[data-state=error]{background:#fff0f1;color:#a82135}
+.lp-feedback-status[data-state=success]{background:#e6f7ed;color:#12643a}
+html[data-lp-theme=dark] .lp-feedback-status{background:#23354e;color:#d4e6ff}
+html[data-lp-theme=dark] .lp-feedback-status[data-state=error]{background:#48272d;color:#ffc5cb}
+html[data-lp-theme=dark] .lp-feedback-status[data-state=success]{background:#173c30;color:#a9efc5}
+#lpFeedbackForm .primary{width:100%;min-height:44px}
+#lpFeedbackForm .primary:disabled{opacity:.65}
+.lp-feedback-settings{padding:14px 0;border-top:1px solid var(--line);margin-top:14px;display:grid;gap:7px}
+.lp-feedback-settings strong{font-size:.9rem;color:var(--navy)}
+.lp-feedback-settings small{font-size:.75rem;color:var(--muted);line-height:1.6}
+.lp-feedback-settings button{justify-self:start}
+@media(max-width:480px){.lp-feedback-grid{grid-template-columns:1fr;gap:14px}.modal:has(#lpFeedbackForm){padding:18px}.lp-feedback-field input,.lp-feedback-field select,.lp-feedback-field textarea{font-size:max(16px,.9rem)}}
+</style>
+</head>
 <body>
 <iframe id="app" title="LogiPractice"></iframe>
 <div id="modalRoot"></div>
-<aside id="lpchat" aria-label="Trợ lý LogiPractice"><div class="lpc-head"><span class="lpc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg></span><div class="lpc-title"><strong>Trợ lý LogiPractice</strong><small>Hỏi nhanh về nghiệp vụ</small></div><button class="lpc-min" id="lpcMin" type="button" aria-label="Thu nhỏ khung chat" aria-expanded="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button></div><div class="lpc-body" id="lpcBody" aria-live="polite"></div><form class="lpc-form" id="lpcForm" autocomplete="off"><input id="lpcInput" type="text" maxlength="500" placeholder="Nhập câu hỏi..." aria-label="Nhập câu hỏi"><button class="lpc-send" id="lpcSend" type="submit" aria-label="Gửi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></button></form></aside>
+<aside id="lpchat" aria-label="Trợ lý LogiPractice"><div class="lpc-head"><span class="lpc-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg></span><div class="lpc-title"><strong>Trợ lý LogiPractice</strong><small>Hỏi nhanh về nghiệp vụ</small></div><button class="lpc-min" id="lpcMin" type="button" aria-label="Thu nhỏ khung chat" aria-expanded="true"><svg class="lpc-collapse-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg><svg class="lpc-launch-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg></button></div><div class="lpc-body" id="lpcBody" aria-live="polite"></div><form class="lpc-form" id="lpcForm" autocomplete="off"><input id="lpcInput" type="text" maxlength="500" placeholder="Nhập câu hỏi..." aria-label="Nhập câu hỏi"><button class="lpc-send" id="lpcSend" type="submit" aria-label="Gửi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></button></form></aside>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
@@ -237,8 +272,60 @@ const lpSystem=matchMedia('(prefers-color-scheme: dark)');
 function applyAppearance(doc=document){const r=doc.documentElement;if(!r)return;const dark=lpPrefs.theme==='dark'||(lpPrefs.theme==='system'&&lpSystem.matches);r.dataset.lpTheme=dark?'dark':'light';r.dataset.lpFont=lpPrefs.font;r.dataset.lpMotion=lpPrefs.motion?'reduce':'normal';r.style.fontSize=({sm:14,md:16,lg:18,xl:20}[lpPrefs.font]||16)+'px';const css=doc.getElementById('lp-dark');if(css)css.media=dark?'all':'not all';}
 function applyAllAppearance(){applyAppearance();try{applyAppearance(frame.contentDocument)}catch(e){}}
 function saveAppearance(){try{localStorage.setItem(LP_PREF_KEY,JSON.stringify(lpPrefs))}catch(e){}applyAllAppearance();}
-function applyChatPreference(){const box=$('#lpchat'),b=$('#lpcMin');box.classList.toggle('min',!!lpPrefs.chatMin);b.setAttribute('aria-expanded',String(!lpPrefs.chatMin));b.setAttribute('aria-label',lpPrefs.chatMin?'Mở rộng khung chat':'Thu nhỏ khung chat');}
-function openAppearanceSettings(){modal('Cài đặt',`<div id="lpSettings"><div class="lp-settings-row"><label for="lpTheme">Giao diện</label><select id="lpTheme"><option value="light">Sáng</option><option value="dark">Tối (Dark mode)</option><option value="system">Theo hệ thống</option></select><small>Áp dụng cho tất cả trang và trợ lý AI.</small></div><div class="lp-settings-row"><label for="lpFont">Cỡ chữ</label><select id="lpFont"><option value="sm">Nhỏ</option><option value="md">Vừa (mặc định)</option><option value="lg">Lớn</option><option value="xl">Cực lớn</option></select><small>Thay đổi kích thước chữ, không thay đổi dữ liệu học tập.</small></div><div class="lp-settings-row"><label class="lp-settings-check"><input id="lpMotion" type="checkbox">Giảm hiệu ứng chuyển động</label><label class="lp-settings-check"><input id="lpChatMin" type="checkbox">Thu nhỏ trợ lý AI</label></div><p class="lp-settings-note">Tùy chọn giao diện tự lưu trên trình duyệt này.</p><div class="lp-settings-footer"><button class="secondary" id="lpResetAppearance">Khôi phục mặc định</button><button class="secondary lp-reset-btn" id="resetProgress">Xóa tiến độ học tập</button></div><p class="lp-settings-note">Xóa tiến độ sẽ xóa kết quả học tập; nếu đã đăng nhập, thay đổi được đồng bộ với tài khoản.</p></div>`);
+function applyChatPreference(){const box=$('#lpchat'),b=$('#lpcMin');box.classList.toggle('min',!!lpPrefs.chatMin);b.setAttribute('aria-expanded',String(!lpPrefs.chatMin));b.setAttribute('aria-label',lpPrefs.chatMin?'Mở rộng khung chat':'Thu nhỏ khung chat');b.title=lpPrefs.chatMin?'Mở trợ lý LogiPractice':'Thu nhỏ trợ lý LogiPractice';}
+/* Feedback: public Formspree endpoint; no credentials or access tokens are transmitted. */
+const LP_FEEDBACK_ENDPOINT='https://formspree.io/f/xppdgyev';
+let lpFeedbackSending=false;
+function openFeedback(){
+  const profile=LOGI.profile(),signed=LOGI.isSignedIn();
+  const sourcePage=TITLES[current]||'LogiPractice';
+  modal('Gửi phản hồi & Báo lỗi',`<p class="lp-feedback-intro">Gặp lỗi khi học hoặc có ý tưởng cải thiện LogiPractice? Hãy gửi phản hồi trực tiếp cho nhóm phát triển.</p>
+  <form id="lpFeedbackForm">
+    <div class="lp-feedback-grid">
+      <div class="lp-feedback-field"><label for="lpFbName">Họ và tên</label><input id="lpFbName" name="name" autocomplete="name" maxlength="80" required placeholder="Họ và tên" value="${esc(signed&&profile.name!=='Học viên'?profile.name:'')}"></div>
+      <div class="lp-feedback-field"><label for="lpFbEmail">Email liên hệ</label><input id="lpFbEmail" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="example@gmail.com" value="${esc(signed?profile.email||'':'')}"></div>
+    </div>
+    <div class="lp-feedback-field"><label for="lpFbType">Loại phản hồi</label><select id="lpFbType" name="category" required><option>Báo lỗi website</option><option>Báo lỗi kiến thức, đáp án</option><option>Góp ý giao diện</option><option>Đề xuất tính năng mới</option><option>Phản hồi khác</option></select></div>
+    <div class="lp-feedback-field"><label for="lpFbSubject">Tiêu đề</label><input id="lpFbSubject" name="subject" maxlength="120" required placeholder="Tóm tắt vấn đề"></div>
+    <div class="lp-feedback-field"><label for="lpFbMessage">Nội dung chi tiết</label><textarea id="lpFbMessage" name="message" maxlength="3000" required placeholder="Mô tả lỗi, bước tái hiện hoặc góp ý của bạn..."></textarea></div>
+    <input type="hidden" name="page" value="${esc(sourcePage)}">
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+    <p class="lp-feedback-privacy">Nội dung và email liên hệ sẽ được gửi tới nhóm phát triển qua Formspree. Không gửi mật khẩu, mã OTP hoặc thông tin nhạy cảm.</p>
+    <div id="lpFbStatus" class="lp-feedback-status" role="status" aria-live="polite"></div>
+    <button id="lpFbSubmit" type="submit" class="primary">Gửi phản hồi</button>
+  </form>`, '<button type="button" class="secondary" id="lpFbBack">Về Cài đặt</button>');
+  const form=$('#lpFeedbackForm'),status=$('#lpFbStatus'),btn=$('#lpFbSubmit');
+  $('#lpFbBack').onclick=openAppearanceSettings;
+  function report(state,text){status.dataset.state=state;status.textContent=text;}
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    if(lpFeedbackSending){report('error','Một phản hồi đang được gửi. Vui lòng thử lại sau.');return;}
+    const data=new FormData(form);
+    for(const key of ['name','email','subject','message']){const value=String(data.get(key)||'').trim();if(!value){report('error','Vui lòng điền đầy đủ thông tin.');return;}data.set(key,value);}
+    data.set('_subject','[LogiPractice] '+data.get('subject'));
+    lpFeedbackSending=true;btn.disabled=true;btn.textContent='Đang gửi…';report('pending','Đang gửi phản hồi…');
+    const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),20000);
+    try{
+      const res=await fetch(LP_FEEDBACK_ENDPOINT,{method:'POST',headers:{Accept:'application/json'},body:data,signal:ctrl.signal});
+      if(!res.ok){if(res.status===429)throw new Error('Đã vượt giới hạn gửi. Vui lòng thử lại sau.');throw new Error('Chưa gửi được phản hồi (HTTP '+res.status+'). Nội dung vẫn được giữ lại, vui lòng thử lại.');}
+      const result=await res.json();if(result.ok!==true)throw new Error('Dịch vụ chưa xác nhận đã nhận phản hồi. Vui lòng kiểm tra hoặc thử lại.');
+      form.reset();report('success','Đã gửi phản hồi thành công! Cảm ơn bạn đã giúp LogiPractice hoàn thiện hơn.');
+    }catch(err){report('error',err.name==='AbortError'?'Chưa nhận được xác nhận do kết nối quá lâu. Vui lòng kiểm tra rồi thử lại.':err instanceof TypeError?'Không thể kết nối dịch vụ gửi phản hồi. Kiểm tra Internet và thử lại.':String(err.message||'Không thể gửi phản hồi. Vui lòng thử lại.'));}
+    finally{clearTimeout(timer);lpFeedbackSending=false;btn.disabled=false;btn.textContent='Gửi phản hồi';}
+  });
+}
+function addFeedbackFooter(){
+  const doc=frame.contentDocument;if(!doc?.body||doc.getElementById('lpFeedbackFooter'))return;
+  const footer=doc.createElement('footer');footer.id='lpFeedbackFooter';
+  footer.style.cssText='display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:8px;padding:16px 16px 32px;margin:12px auto 0;text-align:center;font-size:.8rem;color:var(--muted,#617894);border-top:1px solid rgba(130,150,175,.23);';
+  const brand=doc.createElement('span');brand.textContent='LogiPractice · Hỗ trợ người học';
+  const link=doc.createElement('button');link.type='button';link.textContent='Gửi phản hồi & Báo lỗi';link.style.cssText='font:inherit;font-weight:700;color:var(--blue,#2785f5);text-decoration:underline;text-underline-offset:3px;border:0;background:transparent;padding:6px 8px;cursor:pointer;';
+  link.onclick=openFeedback;footer.append(brand,link);doc.body.append(footer);
+}
+frame.addEventListener('load',addFeedbackFooter);
+
+function openAppearanceSettings(){modal('Cài đặt',`<div id="lpSettings"><div class="lp-settings-row"><label for="lpTheme">Giao diện</label><select id="lpTheme"><option value="light">Sáng</option><option value="dark">Tối (Dark mode)</option><option value="system">Theo hệ thống</option></select><small>Áp dụng cho tất cả trang và trợ lý AI.</small></div><div class="lp-settings-row"><label for="lpFont">Cỡ chữ</label><select id="lpFont"><option value="sm">Nhỏ</option><option value="md">Vừa (mặc định)</option><option value="lg">Lớn</option><option value="xl">Cực lớn</option></select><small>Thay đổi kích thước chữ, không thay đổi dữ liệu học tập.</small></div><div class="lp-settings-row"><label class="lp-settings-check"><input id="lpMotion" type="checkbox">Giảm hiệu ứng chuyển động</label><label class="lp-settings-check"><input id="lpChatMin" type="checkbox">Thu nhỏ trợ lý AI</label></div><p class="lp-settings-note">Tùy chọn giao diện tự lưu trên trình duyệt này.</p><div class="lp-settings-footer"><button class="secondary" id="lpResetAppearance">Khôi phục mặc định</button><button class="secondary lp-reset-btn" id="resetProgress">Xóa tiến độ học tập</button></div><p class="lp-settings-note">Xóa tiến độ sẽ xóa kết quả học tập; nếu đã đăng nhập, thay đổi được đồng bộ với tài khoản.</p><div class="lp-feedback-settings"><strong>Hỗ trợ & góp ý</strong><small>Báo lỗi nội dung, giao diện hoặc gửi đề xuất cho nhóm phát triển.</small><button type="button" class="secondary" id="lpOpenFeedback">Gửi phản hồi & Báo lỗi</button></div></div>`);
+$('#lpOpenFeedback').onclick=openFeedback;
 function fill(){$('#lpTheme').value=lpPrefs.theme;$('#lpFont').value=lpPrefs.font;$('#lpMotion').checked=!!lpPrefs.motion;$('#lpChatMin').checked=!!lpPrefs.chatMin}fill();
 $('#lpTheme').onchange=e=>{lpPrefs.theme=e.target.value;saveAppearance()};$('#lpFont').onchange=e=>{lpPrefs.font=e.target.value;saveAppearance()};$('#lpMotion').onchange=e=>{lpPrefs.motion=e.target.checked;saveAppearance()};$('#lpChatMin').onchange=e=>{lpPrefs.chatMin=e.target.checked;saveAppearance();applyChatPreference()};$('#lpResetAppearance').onclick=()=>{lpPrefs={...LP_DEFAULT};saveAppearance();applyChatPreference();fill()};
 $('#resetProgress').onclick=()=>{if(accountLoading||!confirm('Xóa toàn bộ tiến độ học tập?'))return;saved={answers:{},profile:saved.profile,completed:{},earned:{}};saveAccountPart('reset');closeModal();if(current==='ho-so'||current==='hoc-tap')reload()};}
